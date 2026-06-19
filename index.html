@@ -1,0 +1,1251 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Poulami 🌸✨</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+
+font-family:'Poppins',sans-serif;
+
+overflow:hidden;
+
+height:100vh;
+
+background:linear-gradient(
+135deg,
+#d9c2ff,
+#f8edff,
+#edd9ff
+);
+
+}
+
+
+/* SCENES */
+
+.scene{
+
+position:absolute;
+
+top:0;
+left:0;
+
+width:100%;
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+opacity:0;
+
+pointer-events:none;
+
+transition:
+
+opacity 2s ease,
+
+transform 2s ease;
+
+
+}
+
+.scene.active{
+
+opacity:1;
+
+pointer-events:auto;
+
+}
+
+
+/* GLASS CARD */
+
+.card{
+
+width:90%;
+
+max-width:750px;
+
+padding:50px;
+
+background:rgba(255,255,255,.28);
+
+backdrop-filter:blur(30px);
+
+border-radius:40px;
+
+box-shadow:0 20px 50px rgba(0,0,0,.15);
+
+text-align:center;
+
+animation:fadeIn 2s;
+
+}
+
+
+/* TITLES */
+
+.title{
+
+font-family:'Great Vibes',cursive;
+
+font-size:72px;
+
+color:#7a43b6;
+
+}
+
+
+/* NORMAL TEXT */
+
+.text{
+
+font-size:19px;
+
+line-height:1.8;
+
+letter-spacing:.3px;
+
+word-spacing:1px;
+
+font-weight:500;
+
+color:#4f2c6d;
+
+}
+
+
+/* STARS */
+
+.star{
+
+position:absolute;
+
+color:white;
+
+opacity:.5;
+
+animation:twinkle 2s infinite;
+
+}
+
+@keyframes twinkle{
+
+0%{
+
+opacity:.3;
+transform:scale(.9);
+
+}
+
+50%{
+
+opacity:1;
+transform:scale(1.1);
+
+}
+
+100%{
+
+opacity:.3;
+transform:scale(.9);
+
+}
+
+}
+
+
+/* PETALS */
+
+.petal{
+
+position:absolute;
+
+top:-50px;
+
+animation:fall linear infinite;
+
+opacity:.8;
+
+}
+
+@keyframes fall{
+
+0%{
+
+transform:translateY(-50px) rotate(0deg);
+
+}
+
+100%{
+
+transform:translateY(110vh) rotate(360deg);
+
+}
+
+}
+
+/* FADE */
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+
+/* OPEN CARD */
+
+.open-card{
+
+cursor:pointer;
+
+transition:.6s;
+
+}
+
+.open-card:hover{
+
+transform:scale(1.05);
+
+}
+
+
+
+/* GIFT */
+
+.gift{
+
+font-size:80px;
+
+margin-top:30px;
+
+animation:bounce 1.8s infinite;
+
+}
+
+
+
+@keyframes bounce{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+/* MAIN PHOTO */
+
+.main-photo{
+
+width:240px;
+
+height:310px;
+
+object-fit:cover;
+
+border-radius:25px;
+
+border:8px solid white;
+
+opacity:0;
+
+filter:blur(20px);
+
+transform:scale(.8);
+
+transition:4s;
+
+box-shadow:0 15px 40px rgba(0,0,0,.2);
+
+}
+
+
+
+/* BIRTHDAY TEXT */
+
+.birthday-text{
+
+margin-top:25px;
+
+min-height:120px;
+
+}
+
+
+
+/* CAKE */
+
+.cake{
+
+font-size:70px;
+
+margin-top:25px;
+
+animation:bounce 1.5s infinite;
+
+}
+/* MESSAGE */
+
+.message-text{
+
+margin-top:30px;
+
+min-height:300px;
+
+line-height:1.8;
+
+letter-spacing:.3px;
+
+word-spacing:1px;
+
+font-size:20px;
+
+font-weight:500;
+
+color:#4f2c6d;
+
+}
+/* MEMORIES */
+
+.memory-container{
+
+width:95%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-wrap:wrap;
+
+gap:25px;
+
+}
+
+
+
+.polaroid{
+
+background:white;
+
+padding:15px 15px 40px;
+
+border-radius:15px;
+
+box-shadow:0 15px 35px rgba(0,0,0,.2);
+
+opacity:0;
+
+filter:blur(20px);
+
+transform:scale(.8);
+
+transition:2s;
+
+animation:float 4s infinite ease-in-out;
+
+}
+
+
+
+.polaroid img{
+
+width:180px;
+
+height:240px;
+
+object-fit:cover;
+
+border-radius:10px;
+
+}
+
+
+
+.memory-message{
+
+width:100%;
+
+text-align:center;
+
+font-family:'Great Vibes',cursive;
+
+font-size:42px;
+
+color:#7a43b6;
+
+line-height:1.7;
+
+margin-top:20px;
+
+}
+
+
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+/* FINAL SCENE */
+
+.final-message{
+
+margin-top:30px;
+
+min-height:220px;
+
+font-size:21px;
+
+line-height:1.8;
+
+letter-spacing:.3px;
+
+word-spacing:1px;
+
+color:#4f2c6d;
+
+font-weight:500;
+
+}
+
+
+
+.signature{
+
+margin-top:40px;
+
+font-size:34px;
+
+font-family:'Great Vibes',cursive;
+
+color:#8c5bc6;
+
+}
+
+
+
+.footer{
+
+margin-top:10px;
+
+font-size:18px;
+
+color:#7a43b6;
+
+}
+@media(max-width:768px){
+
+.card{
+
+padding:35px;
+
+width:92%;
+
+}
+
+
+.title{
+
+font-size:55px;
+
+}
+
+
+.text{
+
+font-size:17px;
+
+}
+
+
+.main-photo{
+
+width:200px;
+
+height:260px;
+
+}
+
+
+.polaroid img{
+
+width:150px;
+
+height:200px;
+
+}
+
+
+.memory-message{
+
+font-size:32px;
+
+}
+
+
+.signature{
+
+font-size:28px;
+
+}
+
+}
+/* ================= MOBILE ================= */
+
+@media (max-width:768px){
+
+body{
+
+overflow:hidden;
+
+}
+
+
+/* Cards */
+
+.card{
+
+width:92%;
+
+padding:30px;
+
+}
+
+
+/* Titles */
+
+.title{
+
+font-size:50px;
+
+line-height:1.2;
+
+}
+
+
+/* Normal Text */
+
+.text{
+
+font-size:16px;
+
+line-height:1.7;
+
+}
+
+
+/* Main Birthday Photo */
+
+.main-photo{
+
+width:180px;
+
+height:240px;
+
+}
+
+
+/* Cake */
+
+.cake{
+
+font-size:55px;
+
+}
+
+
+/* Message Scene */
+
+.message-text{
+
+font-size:17px;
+
+min-height:250px;
+
+}
+
+
+/* Memories Layout */
+
+.memory-container{
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+gap:20px;
+
+padding-top:30px;
+
+padding-bottom:40px;
+
+}
+
+
+/* Polaroids */
+
+.polaroid{
+
+padding:12px 12px 30px;
+
+}
+
+
+.polaroid img{
+
+width:150px;
+
+height:200px;
+
+}
+
+
+/* Memory Quote */
+
+.memory-message{
+
+font-size:30px;
+
+line-height:1.5;
+
+}
+
+
+/* Final Message */
+
+.final-message{
+
+font-size:17px;
+
+line-height:1.7;
+
+}
+
+
+/* Signature */
+
+.signature{
+
+font-size:28px;
+
+}
+
+
+/* Footer */
+
+.footer{
+
+font-size:15px;
+
+}
+
+
+/* Gift */
+
+.gift{
+
+font-size:65px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<!-- AUDIO -->
+
+<audio id="music" loop>
+
+<source src="riverflowsinyou.mp3">
+
+</audio>
+
+<!-- SCENE 1 -->
+
+<div class="scene active" id="scene1">
+
+<div class="card open-card">
+
+<div class="title">
+
+A Little Birthday Surprise ✨
+
+</div>
+
+
+<div class="text" style="margin-top:25px;">
+
+Tap To Open 🎁
+
+<br><br>
+
+For Someone Special 🌸
+
+</div>
+
+
+<div class="gift">
+
+🎁
+
+</div>
+
+</div>
+
+</div>
+
+<!-- SCENE 2 -->
+
+<div class="scene" id="scene2">
+
+<div class="card">
+
+<img src="main.jpg" class="main-photo">
+
+<div class="title" style="margin-top:25px;">
+
+Happy Birthday, Poulami! 🎂✨
+
+</div>
+
+
+<div class="text birthday-text">
+
+<span id="birthdayTyping"></span>
+
+</div>
+
+
+<div class="cake">
+
+🎂
+
+</div>
+
+</div>
+
+</div>
+<!-- SCENE 3 -->
+
+<div class="scene" id="scene3">
+
+<div class="card">
+
+<div class="title">
+
+A Special Message 🌸
+
+</div>
+
+
+<div class="text message-text">
+
+<span id="messageTyping"></span>
+
+</div>
+
+</div>
+
+</div>
+<!-- SCENE 4 -->
+
+<div class="scene" id="scene4">
+
+<div class="memory-container">
+
+<div class="polaroid" id="photo1">
+<img src="memory1.jpg">
+</div>
+
+<div class="polaroid" id="photo2">
+<img src="memory2.jpg">
+</div>
+
+<div class="polaroid" id="photo3">
+<img src="memory3.jpg">
+</div>
+
+<div class="polaroid" id="photo4">
+<img src="memory4.jpg">
+</div>
+
+<div class="polaroid" id="photo5">
+<img src="memory5.jpg">
+</div>
+
+<div class="memory-message">
+
+Stay happy,
+
+<br>
+
+Stay blessed,
+
+<br>
+
+and keep shining
+
+<br>
+
+the way you always do 🌸✨
+
+</div>
+
+</div>
+
+</div>
+<!-- SCENE 5 -->
+
+<div class="scene" id="scene5">
+
+<div class="card">
+
+<div class="title">
+
+Happy Birthday Once Again 🌸✨
+
+</div>
+
+
+<div class="text final-message">
+
+<span id="finalTyping"></span>
+
+</div>
+
+
+<div class="signature">
+
+— Roni Roy 🌸
+
+</div>
+
+
+<div class="footer">
+
+With warm wishes ✨
+
+</div>
+
+</div>
+
+</div>
+
+
+<script>
+
+/* STARS */
+/* START MOVIE */
+
+document.querySelector(".open-card")
+.addEventListener("click",()=>{
+
+document.getElementById("music")
+.play()
+.catch(()=>{});
+
+createConfetti();
+
+setTimeout(()=>{
+
+showScene(2);
+
+startBirthdayScene();
+
+setTimeout(()=>{
+
+showScene(3);
+
+startMessageScene();
+
+},10000);
+
+},2000);
+
+setTimeout(()=>{
+
+showScene(4);
+
+startMemoryScene();
+
+},28000);
+
+setTimeout(()=>{
+
+showScene(5);
+
+startFinalScene();
+
+},40000);
+
+});
+
+
+
+/* CONFETTI */
+
+function createConfetti(){
+
+for(let i=0;i<150;i++){
+
+let confetti=document.createElement("div");
+
+confetti.innerHTML="🎉";
+
+confetti.style.position="absolute";
+
+confetti.style.left=Math.random()*100+"vw";
+
+confetti.style.top="-50px";
+
+confetti.style.fontSize=
+10+Math.random()*25+"px";
+
+confetti.style.animation=
+"fall 4s linear";
+
+document.body.appendChild(confetti);
+
+}
+
+}
+
+for(let i=0;i<60;i++){
+
+let star=document.createElement("div");
+
+star.className="star";
+
+star.innerHTML="✦";
+
+star.style.left=Math.random()*100+"vw";
+
+star.style.top=Math.random()*100+"vh";
+
+star.style.fontSize=
+10+Math.random()*15+"px";
+
+document.body.appendChild(star);
+
+}
+
+
+/* PETALS */
+
+for(let i=0;i<40;i++){
+
+let petal=document.createElement("div");
+
+petal.className="petal";
+
+petal.innerHTML="🌸";
+
+petal.style.left=Math.random()*100+"vw";
+
+petal.style.fontSize=
+10+Math.random()*20+"px";
+
+petal.style.animationDuration=
+5+Math.random()*8+"s";
+
+document.body.appendChild(petal);
+
+}
+/* SHOW SCENE */
+function showScene(number){
+
+let scenes=document.querySelectorAll(".scene");
+
+scenes.forEach(scene=>{
+
+scene.style.opacity="0";
+
+scene.style.pointerEvents="none";
+
+scene.classList.remove("active");
+
+});
+
+
+setTimeout(()=>{
+
+let nextScene=document.getElementById(
+"scene"+number
+);
+
+nextScene.classList.add("active");
+
+nextScene.style.opacity="1";
+
+nextScene.style.pointerEvents="auto";
+
+},1000);
+
+}
+
+
+
+
+/* SCENE 2 */
+
+let birthdayMessage =
+
+`Turning 18 today 🌸
+
+May this year bring you happiness,
+success and countless beautiful memories.`;
+
+
+
+function startBirthdayScene(){
+
+document.querySelector(".main-photo")
+.style.opacity="1";
+
+document.querySelector(".main-photo")
+.style.filter="blur(0px)";
+
+document.querySelector(".main-photo")
+.style.transform="scale(1)";
+
+
+let i=0;
+
+function typing(){
+
+if(i < birthdayMessage.length){
+
+document.getElementById(
+"birthdayTyping"
+).innerHTML +=
+birthdayMessage.charAt(i);
+
+i++;
+
+setTimeout(typing,20);
+
+}
+
+}
+
+typing();
+
+}
+/* SCENE 3 */
+
+let specialMessage =
+
+`Even though we haven't met many times,
+
+you've always left a positive impression.
+
+Your kindness, personality,
+
+and the way you carry yourself
+
+have always stood out beautifully.
+
+I'm truly glad to know someone
+
+as wonderful as you.
+
+May life always bring you happiness,
+
+success, and countless reasons to smile. ✨`;
+
+
+
+function startMessageScene(){
+
+let i=0;
+
+document.getElementById(
+"messageTyping"
+).innerHTML="";
+
+function typing(){
+
+if(i < specialMessage.length){
+
+document.getElementById(
+"messageTyping"
+).innerHTML +=
+specialMessage.charAt(i);
+
+i++;
+
+setTimeout(typing,35);
+
+}
+
+}
+
+typing();
+
+}
+/* SCENE 4 */
+
+function startMemoryScene(){
+
+let photos=[
+
+photo1,
+photo2,
+photo3,
+photo4,
+photo5
+
+];
+
+photos.forEach((photo,index)=>{
+
+setTimeout(()=>{
+
+photo.style.opacity="1";
+
+photo.style.filter="blur(0px)";
+
+photo.style.transform="scale(1)";
+
+},index*2500);
+
+});
+
+}
+/* SCENE 5 */
+
+let finalMessage=
+
+`Just know that I genuinely care about you,
+
+and I'm always happy to see you doing well.
+
+Wishing you a beautiful year ahead,
+
+filled with joy, success,
+
+and countless happy moments.
+
+Happy Birthday once again,
+
+Poulami! 🤗🌸✨`;
+
+
+
+function startFinalScene(){
+
+let i=0;
+
+document.getElementById(
+"finalTyping"
+).innerHTML="";
+
+
+function typing(){
+
+if(i<finalMessage.length){
+
+document.getElementById(
+"finalTyping"
+).innerHTML +=
+finalMessage.charAt(i);
+
+i++;
+
+setTimeout(typing,35);
+
+}
+
+}
+
+typing();
+
+}
+
+</script>
+
+</body>
+</html>
